@@ -1,0 +1,28 @@
+body {
+  background-color: #f2e6ff;
+  font-style: oblique;
+}
+.container {
+  margin: 30px;
+}
+.container h1 {
+  color: purple;
+}
+.container .card {
+  padding: 20px;
+  text-align: left;
+  background-color: purple;
+  color: white;
+  width: 200px;
+}
+.container .card h2 {
+  color: yellow;
+}
+.container .card p {
+  font-size: 16px;
+}
+.container .card button {
+  background-color: white;
+  color: purple;
+  padding: 10px;
+}
